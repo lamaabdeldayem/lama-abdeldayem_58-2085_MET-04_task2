@@ -1,8 +1,8 @@
 # Task 2: Contracts, nested data and a star schema
 
-**Name:** Lama [Surname]
-**ID:** [xx-xxxx]
-**Major / Lab group:** [MAJOR-##]
+**Name:** Lama Abdeldayem
+**ID:** 58-2085
+**Major / Lab group:** MET-04
 
 CSEN1095 Data Engineering, W26
 
